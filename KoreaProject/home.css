@@ -1,0 +1,32 @@
+/* Changes all elements in body*/
+body{
+    background-color: wheat;
+    font-family: Arial;
+}
+
+#title{
+
+}
+/* Allows Flex*/
+.container{
+    display:flex;
+}
+
+a{
+  text-decoration:none;
+  color:black;
+}
+nav a{
+  flex:1;
+  font-size: 30px;
+  padding:10px;
+  transition:0.5s
+}
+
+nav a:hover{
+    flex:1;
+    font-size:40px;
+    color:white;
+    background-color: black;
+    transition:0.5s;
+}
