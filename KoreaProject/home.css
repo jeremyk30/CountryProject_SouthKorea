@@ -3,18 +3,20 @@ body{
     background-color: wheat;
     font-family: Arial;
 }
-
+/* Title Decor*/
 #title{
-
+    text-align: center;
+    font-size:20px;
 }
 /* Allows Flex*/
 .container{
     display:flex;
 }
-
+/* Nav Bar Default */
 a{
   text-decoration:none;
   color:black;
+  border-radius: 10px;
 }
 nav a{
   flex:1;
