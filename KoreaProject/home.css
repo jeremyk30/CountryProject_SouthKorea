@@ -8,6 +8,11 @@ body{
     text-align: center;
     font-size:20px;
 }
+/* Center Stuff */
+.center{
+    text-align: center;
+}
+
 /* Allows Flex*/
 .container{
     display:flex;
@@ -24,10 +29,11 @@ nav a{
   text-align: center;
   font-size: 30px;
   padding:10px;
-  transition:1s;
+  transition:0.5s;
   outline: auto;
   outline-width: 5px;
   outline-color:lightcoral;
+  background-color: bisque;
 }
 
 nav a:hover{
@@ -35,7 +41,7 @@ nav a:hover{
     font-size:40px;
     color:white;
     background-color: black;
-    transition:1s;
+    transition:0.5s;
     outline:auto;
     outline-width: 5px;
     outline-color:lightblue;
