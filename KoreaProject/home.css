@@ -3,6 +3,10 @@ body{
     background-color: wheat;
     font-family: Arial;
 }
+/* flex */
+.flex{
+    flex:1;
+}
 /* Title Decor*/
 #title{
     text-align: center;
@@ -10,7 +14,8 @@ body{
 }
 /* Center Stuff */
 .center{
-    text-align: center;
+    justify-content: center;
+    align-items: center;
 }
 
 /* Allows Flex*/
