@@ -4,8 +4,11 @@ body{
     font-family: Arial;
 }
 /* flex */
-.flex{
+.flex1{
     flex:1;
+}
+.flex2{
+    flex:2;
 }
 /* Title Decor*/
 #title{
@@ -14,8 +17,11 @@ body{
 }
 /* Center Stuff */
 .center{
-    justify-content: center;
-    align-items: center;
+  justify-content:center;
+  align-items:center;
+}
+.textcenter{
+    text-align: center;
 }
 
 /* Allows Flex*/
