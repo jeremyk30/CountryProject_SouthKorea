@@ -5,10 +5,23 @@
         <link href="home.css" rel="stylesheet" type="text/css" />
     </head>
 
+    <style>
+        body {
+            /* Background image */
+            background-image: url('images/bgkorea.webp');
+            /* Avoid repeating image*/
+            background-repeat: no-repeat;
+            /* make sure the background is always covered*/
+            background-attachment: fixed;
+            /* Background image cover entire element*/
+            background-size: cover;
+}
+    </style>
+
     <body>
         <div>
             <div id="title">
-                <h1 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif">Landmark</h1>
+                <h1 style="color:white;">Landmarks</h1>
             </div>
             <nav class="container">
                 <a href="index.html">Home</a>
@@ -16,14 +29,46 @@
                 <a href="food.html">Food</a>
                 <a href="landmark.html">Landmark</a>
             </nav>
+            <h1 style="color:white;" class="textcenter">The Places to Go</h1>
+            <div class="container">
+                <div class="center flex1">
+                    <img src="images/southkoreamap.jpg" width="92%" height="97.5%" border="5px">
+                </div>
+                <div class="contianer center flex2" style="background-color: rgba(250, 235, 215, 0.808); padding: 5px">
+                    <h1>About Korea</h1>
+                    <ul style="font-size:30px;">
+                        <li>Gyeongbokgung Palace is the largest and primary royal palace of the Joseon Dynasty in Seoul, South Korea. Built in 1395 under King Taejo, its name means "Palace Greatly Blessed by Heaven"</li>
 
-            <div>
-                <h1>Content Area</h1>
-            </div>
+                        <li>N Seoul Tower is a 236.7-meter (777 ft) communications and observation tower on Namsan Mountain in central Seoul, South Korea. Standing at roughly 480 meters (1,575 ft) above sea level, it is one of Seoul's most recognizable landmarks and offers 360-degree views of the city.</li>
 
-            <div>
-                <h2>Footer</h2>
+                        <li>Jeju island (also known as Jejudo) is South Korea's largest island. Located in the Korea Strait south of the Korean Peninsula, it is a major volcanic and cultural destination often called the "Hawaii of Korea".</li>
+                        
+                        <li>Bulguksa Temple ("Temple of the Buddha Land") is an 8th-century Silla Dynasty Buddhist temple complex on Mount Tohamsan in Gyeongju, South Korea, and a UNESCO World Heritage Site</li>
+                </div>
             </div>
+            <div style="flex-direction:row; margin-top: 8px;" class="container">
+                <div class="imagesub flex1">
+                    <img src="images/Gyeongbokgung.png" width="200px" height="200px" border="5px">
+                    <h1 style="background-color: rgba(250, 235, 215, 0.807);">Gyeongbokgung Palace</h1>
+                </div>
+
+                <div class="imagesub flex1">
+                    <img src="images/NSeoulTower.avif" width="200px" height="200px" border="5px">
+                    <h1 style="background-color: rgba(250, 235, 215, 0.807);">N Seoul Tower</h1>
+                </div>
+
+                <div class="imagesub flex1">
+                    <img src="images/Jejuisland.jpg" width="200px" height="200px" border="5px">
+                    <h1 style="background-color: rgba(250, 235, 215, 0.807);">Jeju island</h1>
+                </div>
+
+                <div class="imagesub flex1">
+                    <img src="images/BulguksaTemple.jpg" width="200px" height="200px" border="5px">
+                    <h1 style="background-color: rgba(250, 235, 215, 0.807);">Bulgogi(Marinated Beef)</h1>
+                </div>
+
+            </div>
+                <h2>©Copyright. Website Is Created By Jeremy Kim.</h2>
         </div>
     </body>
 </html>
